@@ -2,7 +2,7 @@
 
 ***
 
-Electronic Design Automation algorithms (simulation, verification and implementation) continue to adapt in the face or decreasing process geometries. This blog aims to cover application and usage of machine learning algorithms in EDA industry and academics.
+Electronic Design Automation algorithms (Design, Implementation, Simulation, Analysis, Verification and Manufacturing) continue to evolve in the face or decreasing process geometries. This blog aims to cover application and usage of machine industry algorithms in EDA industry and academics.
 
 
 ## External Links
